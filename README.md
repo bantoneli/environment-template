@@ -25,8 +25,8 @@ Certifique-se de ter o Node.js instalado em sua máquina (recomenda-se a versão
 
 1. **Clone este repositório** (ou use-o como template no GitHub):
 
-   git clone https://github.com/seu-usuario/seu-repositorio.git
-   cd seu-repositorio
+   git clone https://github.com/bantoneli/environment-template.git
+   cd environment-template
 
 2. **Instale as dependências:**
 
